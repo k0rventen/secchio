@@ -2,7 +2,7 @@
 
 operator:
   image: ghcr.io/k0rventen/secchio-operator
-  tag: v0.12.0
+  tag: v0.12.0@sha256:21fff15dbc938c3046be780640faeb73c07cec13d7867de8cec9a8b2ea7cafac
   resources:
     requests:
       cpu: 50m
@@ -12,7 +12,7 @@ operator:
       memory: 200Mi
 restic:
   image: ghcr.io/k0rventen/secchio-restic
-  tag: v0.12.0
+  tag: v0.12.0@sha256:972bc007e3931474e0e85699e537221fcb0ebc0aeaa38eba9c0384b1dbe1f731
   # Default window (seconds) over which scheduled backups are spread. Keep it
   # below your schedule interval; a schedule's spec.spreadSeconds overrides it.
   defaultSpreadSeconds: 300
